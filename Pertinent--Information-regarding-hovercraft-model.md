@@ -26,3 +26,7 @@ Educational Implementation Of Hovercraft
 working model of hovercraft
 https://youtu.be/2XIG_DD4tt4?si=9xOSl77wk-1_EX7P
 
+
+
+<img width="1024" height="747" alt="image" src="https://github.com/user-attachments/assets/734bb283-d5a5-48b5-b94b-4bbd33b02b96" />
+

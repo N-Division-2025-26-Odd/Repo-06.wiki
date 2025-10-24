@@ -21,3 +21,8 @@ Educational Implementation Of Hovercraft
 3.Force and momentum
 4.pressure and airflow
 5.Engineering design and problem solving 
+
+
+working model of hovercraft
+https://youtu.be/2XIG_DD4tt4?si=9xOSl77wk-1_EX7P
+

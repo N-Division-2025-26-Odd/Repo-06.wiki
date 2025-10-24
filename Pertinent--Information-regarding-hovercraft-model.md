@@ -14,3 +14,10 @@ Simplified versions, such as balloon hovercrafts made from CDs and bottle caps, 
 | Remote System (RC/Arduino + Transceiver) | Includes a microcontroller (e.g., Arduino UNO), transceiver modules like NRF24L01, receiver, and transmitter. | Allows wireless control of hovercraft’s movement and speed remotely. |
 | Motor Drivers                            | Electronic interface (e.g., L298N) between microcontroller and motors.                                        | Enables control signals to drive motors safely.                      |
 | Receiver &amp; Servo (optional)          | Receives control input from transmitter and adjusts direction or thrust dynamically.                          | Translates remote inputs into motor actions.                         |        |.
+
+Educational Implementation Of Hovercraft
+1. Newton's Laws of Motion
+2. Friction and air cushion
+3.Force and momentum
+4.pressure and airflow
+5.Engineering design and problem solving 

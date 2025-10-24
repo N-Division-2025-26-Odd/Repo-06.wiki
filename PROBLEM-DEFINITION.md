@@ -77,6 +77,8 @@ To design a Hovercraft design which is budget friendly,having weight limitations
 
 ![IMG-20251024-WA0012](https://github.com/user-attachments/assets/74fad614-f867-4478-bf8c-2e717c2fcc2f)
 
+**PROBLEM DEFINITION VERSION 1.3  ****
+
 To design a hoover craft which demonstrates the concept of lift generation,thrust generation and is capable to adjust airflow or fan direction and also maintain balance using equal lift distribution and proper weight placement.
 
 

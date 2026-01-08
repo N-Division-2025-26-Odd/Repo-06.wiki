@@ -81,5 +81,7 @@ A2212 2200KV motor provides suitable thrust/lift.
 A2212 1000kv motor's max power is 150W and A2212 2200KV motor's max power is 270W
 
 Total power needed = 420W
+
 For 12v, current is 420/12 = 35A
+
 Adapter required is 12V 40A 

@@ -76,3 +76,10 @@ A2212 1000KV motor is suitable
 Y axis motor should lift the entire model to hover, so thrust = 506.92 x 1.2 = 608.3g or 5.95N
 
 A2212 2200KV motor provides suitable thrust/lift.
+
+#Adapter Selection 
+A2212 1000kv motor's max power is 150W and A2212 2200KV motor's max power is 270W
+
+Total power needed = 420W
+For 12v, current is 420/12 = 35A
+Adapter required is 12V 40A 
